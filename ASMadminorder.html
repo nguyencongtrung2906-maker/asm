@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý đơn hàng</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .header h1 {
+      margin: 0;
+    }
+
+    .btn-home {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background-color: #1abc9c;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.2s;
+    }
+
+    .btn-home:hover {
+      background-color: #16a085;
+    }
+
+    .content {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .order-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .order-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .order-items div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100px;
+    }
+
+    .order-items img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+
+    .total {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .status {
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Quản lý đơn hàng</h1>
+    <a href="ASMadmin.html" class="btn-home">🏠 Quay về Trang chủ Admin</a>
+  </div>
+
+  <div class="content" id="orderListContainer">
+    <!-- JS sẽ đổ đơn hàng vào đây -->
+  </div>
+
+  <script>
+    const API_ORDERS = "http://localhost:3000/orders";
+
+    function formatVND(n) {
+      return n.toLocaleString("vi-VN") + " ₫";
+    }
+
+    function renderOrderItems(items) {
+      return items.map(item => `
+        <div>
+          <img src="${item.image || 'default.jpg'}" alt="${item.name}">
+          <p>${item.name} × ${item.quantity}</p>
+        </div>
+      `).join('');
+    }
+
+    async function loadOrders() {
+      try {
+        const res = await fetch(API_ORDERS);
+        const orders = await res.json();
+        const container = document.getElementById("orderListContainer");
+
+        if (!orders.length) {
+          container.innerHTML = "<p>Chưa có đơn hàng nào</p>";
+          return;
+        }
+
+        container.innerHTML = orders.map(order => `
+          <div class="card">
+            <div class="order-header">
+              <h3>🧾 Mã đơn #${order.id}</h3>
+              <span class="status">${order.status}</span>
+            </div>
+            <p><b>Khách hàng:</b> ${order.customer.name}</p>
+            ${order.customer.email ? `<p><b>Email:</b> ${order.customer.email}</p>` : ''}
+            <p><b>Địa chỉ:</b> ${order.customer.address}</p>
+            <p><b>Thành phố:</b> ${order.customer.city || '-'}</p>
+            <div class="order-items">
+              ${renderOrderItems(order.items)}
+            </div>
+            <p class="total">Tổng tiền: ${formatVND(order.total)}</p>
+            <p><b>Ngày đặt:</b> ${new Date(order.date).toLocaleString('vi-VN')}</p>
+          </div>
+        `).join('');
+
+      } catch (err) {
+        console.error("Lỗi tải đơn hàng:", err);
+        document.getElementById("orderListContainer").innerHTML = "<p>Lỗi tải dữ liệu</p>";
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadOrders();
+    });
+  </script>
+</body>
+</html>

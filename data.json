@@ -1,0 +1,302 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Áo thun trắng basic",
+      "price": 299000,
+      "quantity": 20,
+      "sold": 95,
+      "date": "2025-07-15",
+      "category": "shirt",
+      "image": "https://down-vn.img.susercontent.com/file/924d38318e94fa9d48017a0d9ee237b7"
+    },
+    {
+      "id": "2",
+      "name": "Áo sơ mi denim",
+      "price": 459000,
+      "quantity": 15,
+      "sold": 95,
+      "date": "2025-07-15",
+      "category": "shirt",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpN7KN3nxXC9x-aifflgs28lFPwh9EUC2tPQ&s"
+    },
+    {
+      "id": "3",
+      "name": "Áo polo cổ bẻ",
+      "price": 349000,
+      "quantity": 12,
+      "sold": 80,
+      "date": "2025-07-20",
+      "category": "shirt",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTf0CPRmrWbdnsow2OTgNlv7zIjLz5gARaxg&s"
+    },
+    {
+      "id": "4",
+      "name": "Áo khoác bomber",
+      "price": 799000,
+      "quantity": 8,
+      "sold": 60,
+      "date": "2025-06-30",
+      "category": "shirt",
+      "image": "https://product.hstatic.net/200000201725/product/11_aabb2373eaac46a4a405b87d6b3b929e_master.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Áo hoodie đen",
+      "price": 599000,
+      "quantity": 10,
+      "sold": 110,
+      "date": "2025-08-10",
+      "category": "shirt",
+      "image": "https://product.hstatic.net/200000602133/product/3_58771700ed43440aab4522aef74b1ed8.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Áo thun in logo",
+      "price": 329000,
+      "quantity": 18,
+      "sold": 75,
+      "date": "2025-07-05",
+      "category": "shirt",
+      "image": "https://dosi-in.com/images/detailed/514/dosiin-icon-denim-ao-thun-icon-denim-logo-play-in-white-514180514180.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Áo sơ mi caro",
+      "price": 399000,
+      "quantity": 14,
+      "sold": 90,
+      "date": "2025-06-25",
+      "category": "shirt",
+      "image": "https://cdn0199.cdn4s.com/media/5fa9e65e6f06b658ef17.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Áo khoác dù",
+      "price": 699000,
+      "quantity": 6,
+      "sold": 55,
+      "date": "2025-08-15",
+      "category": "shirt",
+      "image": "https://product.hstatic.net/200000472743/product/untitled_session7716_10f40341f2504eac9ecbcd394156992e_master.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Áo tank top",
+      "price": 259000,
+      "quantity": 25,
+      "sold": 130,
+      "date": "2025-07-01",
+      "category": "shirt",
+      "image": "https://product.hstatic.net/200000443509/product/mtt503af-_ghi_da__3__a0672cbe3bc04549b138ccbf4f5ec53e_master.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Áo sweater cổ tròn",
+      "price": 649000,
+      "quantity": 9,
+      "sold": 70,
+      "date": "2025-06-20",
+      "category": "shirt",
+      "image": "https://bizweb.dktcdn.net/100/481/348/products/z4668571718813-4dde47e97dfd19f6e71b058efe1d0bcd-1693992474681.jpg?v=1693992479963"
+    },
+    {
+      "id": "11",
+      "name": "Quần jeans rách gối",
+      "price": 499000,
+      "quantity": 10,
+      "sold": 140,
+      "date": "2025-07-10",
+      "category": "pant",
+      "image": "https://down-vn.img.susercontent.com/file/2d6fd1e5d082d34ad0c9c2272a4848d5"
+    },
+    {
+      "id": "12",
+      "name": "Quần jogger đen",
+      "price": 399000,
+      "quantity": 12,
+      "sold": 100,
+      "date": "2025-08-05",
+      "category": "pant",
+      "image": "https://product.hstatic.net/1000189642/product/ndq_0416_copy_56e750354b40408ab76964a2a7ad6bc2.jpg"
+    },
+    {
+      "id": "13",
+      "name": "Quần short kaki",
+      "price": 299000,
+      "quantity": 20,
+      "sold": 85,
+      "date": "2025-07-25",
+      "category": "pant",
+      "image": "https://5sfashion.vn/storage/product/1J1O79NHEkn4GbfIku7eXMqVMyenCm8u.webp"
+    },
+    {
+      "id": "14",
+      "name": "Quần tây slimfit",
+      "price": 459000,
+      "quantity": 8,
+      "sold": 60,
+      "date": "2025-06-28",
+      "category": "pant",
+      "image": "https://file.hstatic.net/200000325151/article/1pp2e_quan-slim-fit-6_a33fe22b045c40988e8592cc148a34db.jpg"
+    },
+    {
+      "id": "15",
+      "name": "Quần jeans xanh cổ điển",
+      "price": 479000,
+      "quantity": 15,
+      "sold": 125,
+      "date": "2025-08-12",
+      "category": "pant",
+      "image": "https://navysi.vn/wp-content/uploads/2024/12/K009-XANH-CO-DIEN-500x500.jpg"
+    },
+    {
+      "id": "16",
+      "name": "Quần thể thao ống suông",
+      "price": 349000,
+      "quantity": 18,
+      "image": "https://salt.tikicdn.com/cache/280x280/ts/product/d7/0d/3f/25fcc3779c166398367a5d8471a0c5bb.jpg"
+    },
+    {
+      "id": "17",
+      "name": "Quần short denim",
+      "price": 329000,
+      "quantity": 141,
+      "sold": 70,
+      "date": "2025-06-22",
+      "category": "pant",
+      "image": "https://4menshop.com/images/thumbs/2019/09/quan-short-jean-regular-ngan-xanh-bien-195-14693.JPG"
+    },
+    {
+      "id": "18",
+      "name": "Quần kaki xám",
+      "price": 389000,
+      "quantity": 11,
+      "sold": 65,
+      "date": "2025-07-08",
+      "category": "pant",
+      "image": "https://4men.com.vn/thumbs/2016/12/quan-kaki-mau-xam-qk161-5903-p.jpg"
+    },
+    {
+      "id": "19",
+      "name": "Quần jogger túi hộp",
+      "price": 429000,
+      "quantity": 9,
+      "sold": 95,
+      "date": "2025-08-02",
+      "category": "pant",
+      "image": "https://thoitrangbigsize.vn/wp-content/uploads/2024/03/1-64.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Quần jeans đen wash",
+      "price": 519000,
+      "quantity": 7,
+      "sold": 105,
+      "date": "2025-06-15",
+      "category": "pant",
+      "image": "https://4menshop.com/images/thumbs/2020/06/quan-jean-rach-goi-qj004-mau-den-15244-slide-products-5ee31c804c721.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "shirt",
+      "name": "Áo"
+    },
+    {
+      "id": "pant",
+      "name": "Quần"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "customer": {
+        "name": "Nguyễn Văn A",
+        "email": "vana@example.com",
+        "address": "123 Lê Lợi, TP.HCM"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "Áo thun trắng basic",
+          "price": 299000,
+          "quantity": 2,
+          "image": "https://down-vn.img.susercontent.com/file/924d38318e94fa9d48017a0d9ee237b7"
+        }
+      ],
+      "total": 598000,
+      "date": "2025-10-22T09:00:00Z",
+      "status": "Chờ xử lý"
+    },
+    {
+      "id": "3283",
+      "customer": {
+        "name": "trung",
+        "phone": "213",
+        "address": "123123",
+        "city": "HCM"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Áo sơ mi denim",
+          "price": 459000,
+          "quantity": 1,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpN7KN3nxXC9x-aifflgs28lFPwh9EUC2tPQ&s"
+        }
+      ],
+      "total": 489000,
+      "payment": "cod",
+      "shippingFee": 30000,
+      "date": "2025-10-22T02:11:26.645Z",
+      "status": "Đang xử lý"
+    },
+    {
+      "id": "69fe",
+      "customer": {
+        "name": "trung",
+        "phone": "213",
+        "address": "123123",
+        "city": "HCM"
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Áo polo cổ bẻ",
+          "price": 349000,
+          "quantity": 1,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTf0CPRmrWbdnsow2OTgNlv7zIjLz5gARaxg&s"
+        }
+      ],
+      "total": 379000,
+      "payment": "cod",
+      "shippingFee": 30000,
+      "date": "2025-10-22T04:36:32.246Z",
+      "status": "Đang xử lý"
+    },
+    {
+      "id": "0fec",
+      "customer": {
+        "name": "trung",
+        "phone": "213",
+        "address": "123123",
+        "city": "HCM"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Áo sơ mi denim",
+          "price": 459000,
+          "quantity": 1,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpN7KN3nxXC9x-aifflgs28lFPwh9EUC2tPQ&s"
+        }
+      ],
+      "total": 489000,
+      "payment": "cod",
+      "shippingFee": 30000,
+      "date": "2025-10-22T06:23:20.152Z",
+      "status": "Đang xử lý"
+    }
+  ]
+}

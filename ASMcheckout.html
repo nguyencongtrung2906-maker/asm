@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ASM1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <img src="https://file.hstatic.net/1000360022/file/xanh.png" alt="">
+        <div class="menu">
+            <ul>
+                <li><a href="ASMproduct.html">sản phẩm</a></li>
+                <li class="position"><a href="">hàng mới</a><p>new</p></li>
+                <li><a href="">áo nam</a></li>
+                <li><a href="">quần nam</a></li>
+                <li><a href="">denim</a></li>
+                <li><a href="">tech urban</a></li>
+                <li class="new"><a href="">outlet</a><p>-50%</p></li>
+            </ul>
+        </div>
+         <div class="icon">
+            <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href=""><i class="fa-solid fa-user"></i></a>
+            <a href=""><i class="fa-solid fa-location-dot"></i></a>
+            <a href="ASMcart.html" class="unit"><i class="fa-solid fa-cart-arrow-down"></i><p id="cart-count">0</p></a>
+        </div>
+    </div>
+
+    <div class="checkout-container">
+        <div class="checkout-left">
+            <h2>Thông tin giao hàng</h2>
+            <form id="checkout-form">
+                <label>Họ và tên</label>
+                <input type="text" id="fullname" required>
+
+                <label>Số điện thoại</label>
+                <input type="tel" id="phone" required>
+
+                <label>Địa chỉ</label>
+                <input type="text" id="address" required>
+
+                <label>Thành phố</label>
+                <select id="city">
+                    <option value="HCM">Hồ Chí Minh</option>
+                    <option value="HN">Hà Nội</option>
+                    <option value="DN">Đà Nẵng</option>
+                </select>
+
+                <a href="ASMcart.html" class="back-cart">← Trở lại giỏ hàng</a>
+            </form>
+        </div>
+
+        <div class="checkout-right">
+            <h2>Đơn hàng của bạn</h2>
+            <div id="order-summary"></div>
+
+            <div class="shipping">
+                <p>Phí vận chuyển: <span id="shipping-fee">30.000₫</span></p>
+            </div>
+
+            <div class="payment">
+                <label>Phương thức thanh toán</label>
+                <select id="payment-method">
+                    <option value="cod">Thanh toán khi nhận hàng (COD)</option>
+                    <option value="bank">Chuyển khoản ngân hàng</option>
+                </select>
+            </div>
+
+            <div class="total">
+                <strong>Tổng cộng: </strong>
+                <span id="grand-total">0₫</span>
+            </div>
+
+            <!-- Chỉnh sửa type="button" để JS redirect hoạt động -->
+            <button id="continue-btn" type="button" class="checkout-btn">Tiếp tục đặt hàng</button>
+        </div>
+    </div>
+
+    <!-- ===== ORDER DETAILS POPUP ===== -->
+    <div id="order-details" class="order-details hidden">
+        <h2>Chi tiết đơn hàng</h2>
+        <p><strong>Mã đơn hàng:</strong> <span id="order-id"></span></p>
+        <p><strong>Ngày đặt:</strong> <span id="order-date"></span></p>
+        <p><strong>Thông tin giao hàng:</strong> <span id="order-shipping"></span></p>
+        <p><strong>Chi tiết đơn hàng:</strong></p>
+        <ul id="order-products"></ul>
+        <p><strong>Phí ship:</strong> <span id="order-ship"></span></p>
+        <p><strong>Phương thức thanh toán:</strong> <span id="order-payment"></span></p>
+        <p><strong>Tổng giá trị đơn hàng:</strong> <span id="order-total"></span></p>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section brand">
+                <h2>ICONDENIM</h2>
+                <p>📞 0878050160</p>
+                <p>📧 sale@icondenim.com</p>
+            </div>
+
+            <div class="footer-section support">
+                <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                <ul>
+                    <li><a href="#">Chính sách đổi trả</a></li>
+                    <li><a href="#">Chính sách Membership</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Chính sách thanh toán</a></li>
+                    <li><a href="#">Chính sách giao hàng</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section stores">
+                <h3>HỆ THỐNG CỬA HÀNG</h3>
+                <ul>
+                    <li><strong>TP HCM - New:</strong> 135 Nguyễn Gia Trí, P.25, Q.Bình Thạnh</li>
+                    <li><strong>Hà Nội:</strong> 72 Phố Huế, Q.Hai Bà Trưng</li>
+                    <li><strong>Đồng Nai:</strong> 1357 Phạm Văn Thuận, P.Bình Đa, Biên Hòa</li>
+                </ul>
+            </div>
+
+            <div class="footer-section social">
+                <h3>KẾT NỐI VỚI CHÚNG TÔI</h3>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <div class="fanpage-preview">
+                    <p>Fanpage: ICON DENIM</p> 
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
